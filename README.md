@@ -38,13 +38,16 @@ Letzte 7 Tage (168 h): `HistGBR` MAE 9,27 / RMSE 11,39 / Bias +0,95, `Naive Lag-
 src/features.py          Feature-Pipeline ohne Data Leakage
 src/train_evaluate.py    Walk-Forward-Training, KPI-Export (outputs/metrics_summary.csv, outputs/predictions_oof.csv)
 src/plot_forecast.py     Chart (outputs/forecast_overview.png)
-tests/test_features.py   Tests zu Leakage-Freiheit und Determinismus
+tests/test_features.py   Tests zu Leakage-Freiheit und Determinismus.
+```
 
 ## Schnellstart
-Bash
+
+```bash
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python src/train_evaluate.py
 python src/plot_forecast.py
 python -m pytest -q
+```
